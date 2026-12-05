@@ -20,6 +20,3 @@ I built this solver for ESI 4312 to show how Branch-and-Bound finds the best int
 | Interactive visualization | The **Search tree** grows from the nodes the algorithm generates. Each child shows the inequality that created it. Select any node to read its status and the reason for the decision in **Node inspector**. |
 | Final results | **Certified optimum**, **Objective value**, and **Nodes explored** summarize the completed search. The count includes each processed LP once, even when it is infeasible. You can check the final objective directly: 8(1) + 11(5) = 63. |
 
-## Publishing this project on GitHub Pages
-
-Create a public GitHub repository and upload the extracted files to the root of the `main` branch, with `index.html` at the top level. Under **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/ (root)**, and save. After deployment, open **Visit site** in a private browser window and run the solver once. The public site URL is the link to submit on Canvas.
